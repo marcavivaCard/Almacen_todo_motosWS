@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALMACEN TODO MOTOS WS | Repuestos y Taller Multimarca</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f0f0;
+            background-image:
+                radial-gradient(circle at 100% 0%, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0) 30%),
+                radial-gradient(circle at 0% 100%, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0) 30%);
+        }
+
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(145deg, #c30000 0%, #9a0000 55%, #6b0000 80%, #120000 100%);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.35), inset 0 1px 1px rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.7);
+        }
+
+        .button-3d:active {
+            transform: translateY(2px);
+        }
+
+        .text-shadow {
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .icon-bg {
+            background: #000;
+            border: 1px solid rgba(255,255,255,0.85);
+        }
+
+        .icon-color {
+            color: #ffdd57;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .social-icon:hover {
+            color: #b48521;
+        }
+
+        .carousel-wrapper {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+            border-radius: 14px;
+            background: #fff;
+            min-height: 420px;
+        }
+
+        #carousel-slides {
+            display: flex;
+            transition: transform 0.7s ease-in-out;
+            width: 100%;
+        }
+
+        .slide {
+            min-width: 100%;
+            width: 100%;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .slide img {
+            width: 100%;
+            max-width: 100%;
+            max-height: 72vh;
+            object-fit: contain;
+            border-radius: 12px;
+            display: block;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen sm:p-4">
+
+<div class="w-full sm:max-w-sm mx-auto bg-black rounded-none sm:rounded-3xl overflow-hidden relative shadow-2xl">
+
+    <a href="#" id="installButton" aria-label="Agregar tarjeta digital a la pantalla de inicio" title="Agregar a pantalla de inicio" class="absolute top-4 left-4 z-20 w-12 h-12 bg-[#c30000] border border-white/30 rounded-full flex items-center justify-center text-white social-icon transition-colors duration-300 cursor-pointer">
+        <i class="fas fa-mobile-screen-button text-2xl"></i>
+    </a>
+
+    <a href="tel:+573011245116" aria-label="Llamar a ALMACEN TODO MOTOS WS" class="absolute top-4 right-4 z-20 w-12 h-12 bg-[#c30000] border border-white/30 rounded-full flex items-center justify-center text-white social-icon transition-colors duration-300 cursor-pointer">
+        <i class="fas fa-phone-alt text-2xl"></i>
+    </a>
+
+    <div class="relative text-center pb-8 bg-black">
+        <div class="absolute top-0 left-0 w-full h-[320px]">
+            <img src="https://i.postimg.cc/MHh2kNzL/Whats-App-Image-2026-05-18-at-11-31-30-AM.jpg" class="w-full h-full object-cover object-top" alt="Principal">
+            <div class="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-black to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 pt-[280px]">
+            <div class="mt-2 relative z-10">
+                <img src="https://i.postimg.cc/bvcJct4Z/ALMACEN-TODO-MOTOS-3.png" class="mx-auto max-w-[297px] w-full" alt="Logo">
+            </div>
+
+            <div class="mt-8 relative z-10">
+                <h2 class="text-2xl font-light text-white">¡Bienvenida(o)!</h2>
+                <p class="font-semibold text-red-500 uppercase tracking-[0.2em] mt-2" style="font-size:0.96rem;">REPUESTOS - ACCESORIOS - CASCOS</p>
+                <p class="text-base font-semibold text-gray-400 uppercase tracking-[0.2em] mt-2">TALLER MULTIMARCA</p>
+                <p class="text-2xl text-white font-medium mt-1 tracking-wide">¡Todo lo que tu moto necesita!</p>
+                <p class="mt-4 tracking-wider" style="font-size:0.9rem; color:rgba(209,213,219,0.7);">TOCA LOS ICONOS PARA INTERACTUAR</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="p-6 pt-4 space-y-5 bg-black rounded-b-3xl">
+
+        <a href="https://wa.me/573011245116" target="_blank" rel="noopener noreferrer" class="relative flex items-center h-14 rounded-full gold-gradient button-3d group cursor-pointer" aria-label="Abrir WhatsApp">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                <i class="fab fa-whatsapp text-4xl icon-color"></i>
+            </div>
+            <span class="w-full pl-16 text-center text-white text-lg font-bold uppercase tracking-wider text-shadow" style="font-size:0.9rem;">Escribeme al WhatsApp</span>
+        </a>
+
+        <a href="#" id="scheduleButton" class="relative flex items-center h-14 rounded-full gold-gradient button-3d group">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                <i class="fas fa-clock text-3xl icon-color"></i>
+            </div>
+            <span class="w-full pl-12 text-center text-white text-lg font-bold uppercase tracking-wider text-shadow" style="font-size:0.9rem;">Horario de atención</span>
+        </a>
+
+        <a href="#" id="proceduresButton" class="relative flex items-center h-14 rounded-full gold-gradient button-3d group">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                <i class="fas fa-fill-drip text-3xl icon-color -rotate-45"></i>
+            </div>
+            <span class="w-full pl-12 text-center text-white text-lg font-bold uppercase tracking-wider text-shadow" style="font-size:0.9rem;">SERVICIO DE TALLER</span>
+        </a>
+
+        <a href="#" id="repuestosButton" class="relative flex items-center h-14 rounded-full gold-gradient button-3d group">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                <i class="fas fa-fill-drip text-3xl icon-color -rotate-45"></i>
+            </div>
+            <span class="w-full pl-12 text-center text-white text-lg font-bold uppercase tracking-wider text-shadow" style="font-size:0.9rem;">REPUESTOS Y LLANTAS</span>
+        </a>
+
+        <a href="https://www.facebook.com/share/1MHFzu3Uuq/?mibextid=wwXIfr" target="_blank" class="relative flex items-center h-14 rounded-full gold-gradient button-3d group">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                <i class="fas fa-share-alt text-3xl icon-color"></i>
+            </div>
+            <span class="w-full pl-16 text-center text-white text-lg font-bold uppercase tracking-wider text-shadow" style="font-size:0.9rem;">REDES SOCIALES</span>
+        </a>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=ALMACEN+TODO+MOTOS+WS" target="_blank" rel="noopener noreferrer" aria-label="Abrir ubicación en Google Maps" id="locationButton" class="relative flex items-center h-14 rounded-full gold-gradient button-3d group cursor-pointer">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                <i class="fas fa-map-marker-alt text-3xl icon-color"></i>
+            </div>
+            <span class="w-full pl-12 text-center text-white text-lg font-bold uppercase tracking-wider text-shadow" style="font-size:0.9rem;">Ubicación</span>
+        </a>
+
+        <a href="#" id="saveContactButton" download="ALMACEN-TODO-MOTOS-WS.vcf" class="relative flex items-center h-14 rounded-full gold-gradient button-3d group">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                <i class="fas fa-address-card text-3xl icon-color"></i>
+            </div>
+            <span class="w-full pl-12 text-center text-white text-lg font-bold uppercase tracking-wider text-shadow" style="font-size:0.9rem;">Guardar Contacto</span>
+        </a>
+    </div>
+</div>
+
+<div id="schedulePopup" class="fixed inset-0 bg-black/70 flex items-center justify-center p-4 z-50 hidden">
+    <div class="bg-[#FFFBF5] rounded-2xl p-6 shadow-xl relative max-w-sm w-full text-center">
+        <button id="closeSchedulePopup" class="absolute top-2 right-2 bg-[#ad853d] text-white w-8 h-8 rounded-full">&times;</button>
+        <h3 class="text-2xl font-medium mb-4 font-playfair text-[#8c6422]">Horario de Atención</h3>
+        <div class="space-y-3 text-gray-700 text-base">
+            <p><strong>De Lunes a Domingos y Festivos:</strong><br>7:00 a.m a 7:00 p.m</p>
+        </div>
+    </div>
+</div>
+
+<div id="installPopup" class="fixed inset-0 bg-black/70 flex items-center justify-center p-4 z-50 hidden">
+    <div class="bg-[#FFFBF5] rounded-2xl p-6 shadow-xl relative max-w-sm w-full text-center">
+        <button id="closeInstallPopup" class="absolute top-2 right-2 bg-[#ad853d] text-white w-8 h-8 rounded-full">&times;</button>
+        <h3 class="text-2xl font-medium mb-4 font-playfair text-[#8c6422]">Agregar Tarjeta al Celular</h3>
+        <div class="space-y-3 text-gray-700 text-base leading-relaxed">
+            <p><strong>Android:</strong><br>Toca los 3 puntos del navegador y selecciona <strong>"Agregar a pantalla principal"</strong>.</p>
+            <p><strong>iPhone:</strong><br>Toca el botón compartir y luego <strong>"Agregar a inicio"</strong>.</p>
+        </div>
+    </div>
+</div>
+
+<div id="proceduresPopup" class="fixed inset-0 bg-black/70 flex items-center justify-center p-4 z-50 hidden">
+    <div class="bg-[#FFFBF5] rounded-2xl p-4 shadow-xl relative max-w-sm w-full max-h-[90vh] flex flex-col">
+
+        <button id="closeProceduresPopup" class="absolute top-2 right-2 bg-[#ad853d] text-white w-8 h-8 rounded-full">&times;</button>
+
+        <h3 id="proceduresPopupTitle" class="text-2xl font-medium mb-4 font-playfair text-[#8c6422] text-center">
+            Trabajos con Calidad
+        </h3>
+
+        <div class="carousel-wrapper">
+            <div id="carousel-slides"></div>
+
+            <button id="prevBtn" class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/40 text-white rounded-full w-8 h-8 flex items-center justify-center z-10">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <button id="nextBtn" class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/40 text-white rounded-full w-8 h-8 flex items-center justify-center z-10">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    const installButton = document.getElementById('installButton');
+    const scheduleButton = document.getElementById('scheduleButton');
+    const proceduresButton = document.getElementById('proceduresButton');
+    const repuestosButton = document.getElementById('repuestosButton');
+    const locationButton = document.getElementById('locationButton');
+
+    const proceduresPopup = document.getElementById('proceduresPopup');
+    const closeProceduresPopup = document.getElementById('closeProceduresPopup');
+    const proceduresPopupTitle = document.getElementById('proceduresPopupTitle');
+
+    const carouselSlides = document.getElementById('carousel-slides');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    const repuestosImages = [
+        'https://i.postimg.cc/nr9DHJV5/WS-motos-(-11).png',
+        'https://i.postimg.cc/bwgHVqZz/WS-motos-(-11)(2).png',
+        'https://i.postimg.cc/tTKhnTMS/WS-motos-(-11)(1).png',
+        'https://i.postimg.cc/rFL18DWL/WS-motos-(-11)(8).png',
+        'https://i.postimg.cc/sgj5hbwk/WS-motos-(-11)(14).png',
+        'https://i.postimg.cc/FK1cP35h/WS-motos-(-11)(13).png',
+        'https://i.postimg.cc/v85nSGKq/WS-motos-(-11)(12).png',
+        'https://i.postimg.cc/QddWt1d2/WS-motos-(-11)(11).png',
+        'https://i.postimg.cc/vm1g7y9J/WS-motos-(-11)(10).png',
+        'https://i.postimg.cc/KYPb7SCs/WS-motos-(-11).jpg'
+    ];
+
+    const tallerImages = [
+        'https://i.postimg.cc/mgjJ3fR8/WS-motos-(-11)(15).png',
+        'https://i.postimg.cc/Twz42Tqp/WS-motos-(-11)(17).png',
+        'https://i.postimg.cc/KvrHFSK2/WS-motos-(-11)(16).png',
+        'https://i.postimg.cc/kGPT3fqC/WS-motos-(-11)(18).png'
+    ];
+
+    
+
+    let images = [];
+    let currentIndex = 0;
+
+    function renderCarousel() {
+        carouselSlides.innerHTML = '';
+
+        images.forEach((src) => {
+            const slide = document.createElement('div');
+            slide.className = 'slide';
+
+            const img = document.createElement('img');
+            img.src = src;
+            img.alt = 'Imagen';
+
+            slide.appendChild(img);
+            carouselSlides.appendChild(slide);
+        });
+
+        updateCarousel();
+    }
+
+    function updateCarousel() {
+        carouselSlides.style.transform = `translateX(-${currentIndex * 100}%)`;
+    }
+
+    function openPopup(imageSet, title) {
+        images = imageSet;
+        currentIndex = 0;
+        proceduresPopupTitle.textContent = title;
+        renderCarousel();
+        proceduresPopup.classList.remove('hidden');
+    }
+
+    function closePopup() {
+        proceduresPopup.classList.add('hidden');
+    }
+
+    proceduresButton.addEventListener('click', function(e) {
+        e.preventDefault();
+        openPopup(tallerImages, 'Servicio de Taller');
+    });
+
+    repuestosButton.addEventListener('click', function(e) {
+        e.preventDefault();
+        openPopup(repuestosImages, 'Repuestos y Llantas');
+    });
+
+    
+
+    nextBtn.addEventListener('click', function() {
+        if (!images.length) return;
+        currentIndex = (currentIndex + 1) % images.length;
+        updateCarousel();
+    });
+
+    prevBtn.addEventListener('click', function() {
+        if (!images.length) return;
+        currentIndex = (currentIndex - 1 + images.length) % images.length;
+        updateCarousel();
+    });
+
+    const installPopup = document.getElementById('installPopup');
+    const closeInstallPopup = document.getElementById('closeInstallPopup');
+
+    installButton.addEventListener('click', function(e) {
+        e.preventDefault();
+        installPopup.classList.remove('hidden');
+    });
+
+    closeInstallPopup.addEventListener('click', function() {
+        installPopup.classList.add('hidden');
+    });
+
+    installPopup.addEventListener('click', function(e) {
+        if (e.target === installPopup) {
+            installPopup.classList.add('hidden');
+        }
+    });
+
+    const schedulePopup = document.getElementById('schedulePopup');
+    const closeSchedulePopup = document.getElementById('closeSchedulePopup');
+
+    scheduleButton.addEventListener('click', function(e) {
+        e.preventDefault();
+        schedulePopup.classList.remove('hidden');
+    });
+
+    closeSchedulePopup.addEventListener('click', function() {
+        schedulePopup.classList.add('hidden');
+    });
+
+    schedulePopup.addEventListener('click', function(e) {
+        if (e.target === schedulePopup) {
+            schedulePopup.classList.add('hidden');
+        }
+    });
+
+    closeProceduresPopup.addEventListener('click', closePopup);
+
+    proceduresPopup.addEventListener('click', function(e) {
+        if (e.target === proceduresPopup) {
+            closePopup();
+        }
+    });
+
+    const vCardData = `BEGIN:VCARD
+VERSION:3.0
+FN:ALMACEN TODO MOTOS WS
+N:ALMACEN TODO MOTOS WS;;;;
+ORG:ALMACEN TODO MOTOS WS
+TITLE:Repuestos - Accesorios - Cascos - Taller Multimarca
+TEL;TYPE=CELL:+573011245116
+URL:https://wa.me/573011245116
+NOTE:Todo lo que tu moto necesita
+END:VCARD`;
+
+    document.getElementById('saveContactButton').href = `data:text/vcard;charset=utf-8,${encodeURIComponent(vCardData)}`;
+</script>
+
+</body>
+</html>
